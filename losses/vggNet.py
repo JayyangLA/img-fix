@@ -6,7 +6,7 @@ from torch.nn import DataParallel
 from torch.nn.parallel import DistributedDataParallel
 from torchvision.models import vgg as vgg
 
-#ÌØÕ÷ÌáÈ¡¾í»ı²ã£¨conv£©¡¢¼¤»î²ã£¨relu£©ºÍ³Ø»¯²ã£¨pool£©
+#ç‰¹å¾æå–å·ç§¯å±‚ï¼ˆconvï¼‰ã€æ¿€æ´»å±‚ï¼ˆreluï¼‰å’Œæ± åŒ–å±‚ï¼ˆpoolï¼‰
 NAMES = {
     'vgg11': [
         'conv1_1', 'relu1_1', 'pool1', 'conv2_1', 'relu2_1', 'pool2',
