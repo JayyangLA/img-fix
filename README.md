@@ -19,15 +19,6 @@
 | 生成场景 · 山湖 · Places | ![山湖原图](docs/examples/generated/scene-01/original.png) | ![山湖加掩码](docs/examples/generated/scene-01/masked.png) | ![山湖修复结果](docs/examples/generated/scene-01/repaired.png) |
 | 生成场景 · 石板街巷 · Places | ![石板街巷原图](docs/examples/generated/scene-02/original.png) | ![石板街巷加掩码](docs/examples/generated/scene-02/masked.png) | ![石板街巷修复结果](docs/examples/generated/scene-02/repaired.png) |
 
-### 新生成的人像
-
-两张人像和上表的两张生成场景均由 ImageGen 生成。人像掩码将一侧脸颊和部分鼻子连起来遮挡，两只眼睛仍可见。[查看生成提示词和掩码来源](docs/examples/generated/README.md)。
-
-| 图片与模型 | 原图 | 加掩码的原图 | 修复结果 |
-| --- | --- | --- | --- |
-| 人像 1 · FFHQ | ![人像 1 原图](docs/examples/generated/portrait-01/original.png) | ![人像 1 加掩码](docs/examples/generated/portrait-01/masked.png) | ![人像 1 修复结果](docs/examples/generated/portrait-01/repaired.png) |
-| 人像 2 · CelebA-HQ | ![人像 2 原图](docs/examples/generated/portrait-02/original.png) | ![人像 2 加掩码](docs/examples/generated/portrait-02/masked.png) | ![人像 2 修复结果](docs/examples/generated/portrait-02/repaired.png) |
-
 ## 本地运行
 
 推理需要支持 CUDA 的 NVIDIA GPU。已验证的本机环境为 `imgfixfinal`，使用 Python 3.8、PyTorch 1.12.0 + CUDA 11.3 和 Gradio 4.44.1。`requirements.txt` 记录了项目原先配置的另一组 PyTorch 与 CUDA 版本。
