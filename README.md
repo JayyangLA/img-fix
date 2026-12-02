@@ -1,6 +1,6 @@
 # Img Fix
 
-基于 MAT 的毕业设计图像修复项目。Gradio 网页接收原图和黑白掩码，支持用 FFHQ、CelebA-HQ 或 Places 权重补全 512 × 512 图像，并显示 PSNR、SSIM 和 MAE。仓库也包含模型、训练和评估源码。
+基于 MAT 的图像修复项目。Gradio 网页接收原图和黑白掩码，支持用 FFHQ、CelebA-HQ 或 Places 权重补全 512 × 512 图像，并显示 PSNR、SSIM 和 MAE。仓库也包含模型、训练和评估源码。
 
 ## 修复前后对比
 
