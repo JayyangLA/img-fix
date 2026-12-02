@@ -2,6 +2,16 @@
 
 基于 MAT 的毕业设计图像修复项目。Gradio 网页接收原图和黑白掩码，支持用 FFHQ、CelebA-HQ 或 Places 权重补全 512 × 512 图像，并显示 PSNR、SSIM 和 MAE。仓库也包含模型、训练和评估源码。
 
+## 修复前后对比
+
+三组项目示例分别使用 FFHQ、CelebA-HQ 和 Places 权重。掩码中黑色是需要补全的区域，白色是保留的区域。每行展示同一输入的实际修复结果。
+
+| 模型 | 修复前 | 掩码 | 修复后 |
+| --- | --- | --- | --- |
+| FFHQ · 人脸 | ![FFHQ 人脸，修复前](docs/examples/ffhq/before.png) | ![FFHQ 修复区域掩码](docs/examples/ffhq/mask.png) | ![FFHQ 人脸，修复后](docs/examples/ffhq/after.png) |
+| CelebA-HQ · 人脸 | ![CelebA-HQ 人脸，修复前](docs/examples/celeba-hq/before.png) | ![CelebA-HQ 修复区域掩码](docs/examples/celeba-hq/mask.png) | ![CelebA-HQ 人脸，修复后](docs/examples/celeba-hq/after.png) |
+| Places · 场景 | ![Places 场景，修复前](docs/examples/places/before.png) | ![Places 修复区域掩码](docs/examples/places/mask.png) | ![Places 场景，修复后](docs/examples/places/after.png) |
+
 ## 本地运行
 
 推理需要支持 CUDA 的 NVIDIA GPU。已验证的本机环境为 `imgfixfinal`，使用 Python 3.8、PyTorch 1.12.0 + CUDA 11.3 和 Gradio 4.44.1。`requirements.txt` 记录了项目原先配置的另一组 PyTorch 与 CUDA 版本。
