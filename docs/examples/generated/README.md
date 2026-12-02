@@ -1,13 +1,13 @@
 # 新样例的生成与修复
 
-原图由内置 ImageGen 生成，处理为 512 × 512。每组的 `mask.png` 是传给 MAT 的二值掩码，黑色代表待补全的区域。修复使用项目的 MAT 生成器、原有预训练权重和默认推理种子 240。
+原图由内置 ImageGen 生成，处理为 512 × 512。每组的 `mask.png` 直接复制自项目的 `gradio_examples/masks/`，黑色代表待补全的区域。修复使用项目的 MAT 生成器、原有预训练权重和默认推理种子 240。
 
-| 样例 | MAT 权重 | 输入掩码 |
-| --- | --- | --- |
-| 人像 1 | FFHQ | [mask.png](portrait-01/mask.png) |
-| 人像 2 | CelebA-HQ | [mask.png](portrait-02/mask.png) |
-| 山湖 | Places | [mask.png](scene-01/mask.png) |
-| 石板街巷 | Places | [mask.png](scene-02/mask.png) |
+| 样例 | MAT 权重 | 原掩码文件名 | 遮挡面积 |
+| --- | --- | --- | --- |
+| 人像 1 | FFHQ | [000003.png](portrait-01/mask.png) | 52.3% |
+| 人像 2 | CelebA-HQ | [000014.png](portrait-02/mask.png) | 63.7% |
+| 山湖 | Places | [000006.png](scene-01/mask.png) | 55.7% |
+| 石板街巷 | Places | [000008.png](scene-02/mask.png) | 70.4% |
 
 ## ImageGen 提示词
 
