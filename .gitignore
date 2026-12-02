@@ -1,0 +1,20 @@
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.env
+.env.*
+
+# Local model weights, inputs, and generated results
+/pretrained/
+/gradio_examples/
+/gradio_img/
+/test_image/
+/output_path/
+/tensorboard_loges/
+/flagged/
+*.pkl
+*.pth
+*.pt

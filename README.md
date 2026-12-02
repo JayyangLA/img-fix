@@ -1,0 +1,31 @@
+# Img Fix
+
+基于 MAT 的毕业设计图像修复项目。Gradio 网页接收原图和黑白掩码，支持用 FFHQ、CelebA-HQ 或 Places 权重补全 512 × 512 图像，并显示 PSNR、SSIM 和 MAE。仓库也包含模型、训练和评估源码。
+
+## 本地运行
+
+推理需要支持 CUDA 的 NVIDIA GPU。已验证的本机环境为 `imgfixfinal`，使用 Python 3.8、PyTorch 1.12.0 + CUDA 11.3 和 Gradio 4.44.1。`requirements.txt` 记录了项目原先配置的另一组 PyTorch 与 CUDA 版本。
+
+从 [MAT 官方下载说明](https://github.com/fenglinglwb/MAT#quick-test) 获取 512 × 512 权重，按模型放在 `pretrained/` 下：
+
+| 网页模型选项 | 本地文件 |
+| --- | --- |
+| FFHQ | `pretrained/FFHQ_512.pkl` |
+| CelebA-HQ | `pretrained/CelebA-HQ_512.pkl` |
+| Places | `pretrained/Places_512_FullData.pkl` |
+
+从仓库根目录启动网页：
+
+```sh
+conda activate imgfixfinal
+python main.py
+```
+
+打开 `http://127.0.0.1:9500`，上传图片和掩码。掩码的黑色区域需要补全，白色区域保留。结果保存在 `gradio_img/result/`。如有本地示例，将图片和掩码放回 `gradio_examples/` 下的对应位置即可在界面显示。
+
+`train_256.sh` 和 `train_512.sh` 记录了原项目的训练配置。使用时请按实际数据位置设置 `--data` 和 `--data_val`。
+
+## 上游代码与许可
+
+- 核心模型及部分训练、评估代码来自 Wenbo Li 等人的 [MAT: Mask-Aware Transformer for Large Hole Image Inpainting](https://github.com/fenglinglwb/MAT)（CVPR 2022）。本项目在其基础上加入 Gradio/FastAPI 界面和本地修复流程。上游代码适用 [CC BY-NC 4.0](licenses/MAT-LICENSE.md)。
+- MAT 基于 NVIDIA 的 [StyleGAN2-ADA PyTorch](https://github.com/NVlabs/stylegan2-ada-pytorch)。仓库中的 NVIDIA 代码保留原版权标记，并附 [NVIDIA 源码许可证](licenses/NVIDIA-StyleGAN2-ADA-LICENSE.txt)。

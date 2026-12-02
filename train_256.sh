@@ -1,0 +1,22 @@
+# 如下配置训练大小为256的图片，如果使用如下配置，显卡显存最少18G
+python train.py \
+--outdir=output_path \
+--gpus=1 \
+--batch=5 \
+--metrics=fid36k5_full \
+--data=/home/zxx/zxxCode_backup/zxxCode/datasets/bmy_original.zip \
+--data_val=/home/zxx/zxxCode_backup/zxxCode/datasets/bmy_original.zip \
+--dataloader=datasets.dataset_256.ImageFolderMaskDataset \
+--mirror=True \
+--cond=False \
+--cfg=places256 \
+--aug=noaug \
+--generator=networks.mat.Generator \
+--discriminator=networks.mat.Discriminator \
+--loss=losses.loss.TwoStageLoss \
+--pr=0.1 \
+--pl=False \
+--truncation=0.5 \
+--style_mix=0.5 \
+--ema=10 \
+--lr=0.001
