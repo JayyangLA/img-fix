@@ -6,24 +6,27 @@
 
 每行从左到右展示完整原图、加掩码的原图和 MAT 修复结果。中间图的黑色部分是模型需要补全的区域。
 
-### 项目原有示例
+### 项目原有示例与生成场景
 
-| 模型 | 原图 | 加掩码的原图 | 修复结果 |
+| 图片与模型 | 原图 | 加掩码的原图 | 修复结果 |
 | --- | --- | --- | --- |
-| FFHQ · 人脸 | ![FFHQ 人脸原图](docs/examples/ffhq/before.png) | ![FFHQ 人脸加掩码](docs/examples/ffhq/masked.png) | ![FFHQ 人脸修复结果](docs/examples/ffhq/after.png) |
-| CelebA-HQ · 人脸 | ![CelebA-HQ 人脸原图](docs/examples/celeba-hq/before.png) | ![CelebA-HQ 人脸加掩码](docs/examples/celeba-hq/masked.png) | ![CelebA-HQ 人脸修复结果](docs/examples/celeba-hq/after.png) |
-| Places · 场景 | ![Places 场景原图](docs/examples/places/before.png) | ![Places 场景加掩码](docs/examples/places/masked.png) | ![Places 场景修复结果](docs/examples/places/after.png) |
+| 原有示例 1 · FFHQ | ![FFHQ 原图](docs/examples/ffhq/before.png) | ![FFHQ 加掩码](docs/examples/ffhq/masked.png) | ![FFHQ 修复结果](docs/examples/ffhq/after.png) |
+| 原有示例 2 · FFHQ | ![n1 原图](docs/examples/legacy/ffhq-n1/original.png) | ![n1 加掩码](docs/examples/legacy/ffhq-n1/masked.png) | ![n1 修复结果](docs/examples/legacy/ffhq-n1/repaired.png) |
+| 原有示例 3 · CelebA-HQ | ![CelebA-HQ 原图](docs/examples/celeba-hq/before.png) | ![CelebA-HQ 加掩码](docs/examples/celeba-hq/masked.png) | ![CelebA-HQ 修复结果](docs/examples/celeba-hq/after.png) |
+| 原有示例 4 · CelebA-HQ | ![nn3 原图](docs/examples/legacy/celeba-hq-nn3/original.png) | ![nn3 加掩码](docs/examples/legacy/celeba-hq-nn3/masked.png) | ![nn3 修复结果](docs/examples/legacy/celeba-hq-nn3/repaired.png) |
+| 原有示例 5 · Places | ![Places 原图](docs/examples/places/before.png) | ![Places 加掩码](docs/examples/places/masked.png) | ![Places 修复结果](docs/examples/places/after.png) |
+| 原有示例 6 · Places | ![f4 原图](docs/examples/legacy/places-f4/original.png) | ![f4 加掩码](docs/examples/legacy/places-f4/masked.png) | ![f4 修复结果](docs/examples/legacy/places-f4/repaired.png) |
+| 生成场景 · 山湖 · Places | ![山湖原图](docs/examples/generated/scene-01/original.png) | ![山湖加掩码](docs/examples/generated/scene-01/masked.png) | ![山湖修复结果](docs/examples/generated/scene-01/repaired.png) |
+| 生成场景 · 石板街巷 · Places | ![石板街巷原图](docs/examples/generated/scene-02/original.png) | ![石板街巷加掩码](docs/examples/generated/scene-02/masked.png) | ![石板街巷修复结果](docs/examples/generated/scene-02/repaired.png) |
 
-### 新生成的图片
+### 新生成的人像
 
-两张虚构人物肖像和两张场景图由 ImageGen 生成，统一为 512 × 512。人像掩码将一侧脸颊和部分鼻子连起来遮挡，两只眼睛仍可见。场景沿用项目原有掩码。四张图分别用表中对应的 MAT 权重修复。[查看生成提示词和掩码来源](docs/examples/generated/README.md)。
+两张人像和上表的两张生成场景均由 ImageGen 生成。人像掩码将一侧脸颊和部分鼻子连起来遮挡，两只眼睛仍可见。[查看生成提示词和掩码来源](docs/examples/generated/README.md)。
 
 | 图片与模型 | 原图 | 加掩码的原图 | 修复结果 |
 | --- | --- | --- | --- |
 | 人像 1 · FFHQ | ![人像 1 原图](docs/examples/generated/portrait-01/original.png) | ![人像 1 加掩码](docs/examples/generated/portrait-01/masked.png) | ![人像 1 修复结果](docs/examples/generated/portrait-01/repaired.png) |
 | 人像 2 · CelebA-HQ | ![人像 2 原图](docs/examples/generated/portrait-02/original.png) | ![人像 2 加掩码](docs/examples/generated/portrait-02/masked.png) | ![人像 2 修复结果](docs/examples/generated/portrait-02/repaired.png) |
-| 山湖 · Places | ![山湖原图](docs/examples/generated/scene-01/original.png) | ![山湖加掩码](docs/examples/generated/scene-01/masked.png) | ![山湖修复结果](docs/examples/generated/scene-01/repaired.png) |
-| 石板街巷 · Places | ![石板街巷原图](docs/examples/generated/scene-02/original.png) | ![石板街巷加掩码](docs/examples/generated/scene-02/masked.png) | ![石板街巷修复结果](docs/examples/generated/scene-02/repaired.png) |
 
 ## 本地运行
 
