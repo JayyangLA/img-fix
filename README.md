@@ -4,13 +4,26 @@
 
 ## 修复前后对比
 
-三组项目示例分别使用 FFHQ、CelebA-HQ 和 Places 权重。掩码中黑色是需要补全的区域，白色是保留的区域。每行展示同一输入的实际修复结果。
+每行从左到右展示完整原图、加掩码的原图和 MAT 修复结果。中间图的黑色部分是模型需要补全的区域。
 
-| 模型 | 修复前 | 掩码 | 修复后 |
+### 新生成的图片
+
+用 ImageGen 生成两张虚构人物肖像和两张场景图，统一处理为 512 × 512 后，分别用表中对应的 MAT 权重修复。[查看生成提示词和输入掩码](docs/examples/generated/README.md)。
+
+| 图片与模型 | 原图 | 加掩码的原图 | 修复结果 |
 | --- | --- | --- | --- |
-| FFHQ · 人脸 | ![FFHQ 人脸，修复前](docs/examples/ffhq/before.png) | ![FFHQ 修复区域掩码](docs/examples/ffhq/mask.png) | ![FFHQ 人脸，修复后](docs/examples/ffhq/after.png) |
-| CelebA-HQ · 人脸 | ![CelebA-HQ 人脸，修复前](docs/examples/celeba-hq/before.png) | ![CelebA-HQ 修复区域掩码](docs/examples/celeba-hq/mask.png) | ![CelebA-HQ 人脸，修复后](docs/examples/celeba-hq/after.png) |
-| Places · 场景 | ![Places 场景，修复前](docs/examples/places/before.png) | ![Places 修复区域掩码](docs/examples/places/mask.png) | ![Places 场景，修复后](docs/examples/places/after.png) |
+| 人像 1 · FFHQ | ![人像 1 原图](docs/examples/generated/portrait-01/original.png) | ![人像 1 加掩码](docs/examples/generated/portrait-01/masked.png) | ![人像 1 修复结果](docs/examples/generated/portrait-01/repaired.png) |
+| 人像 2 · CelebA-HQ | ![人像 2 原图](docs/examples/generated/portrait-02/original.png) | ![人像 2 加掩码](docs/examples/generated/portrait-02/masked.png) | ![人像 2 修复结果](docs/examples/generated/portrait-02/repaired.png) |
+| 山湖 · Places | ![山湖原图](docs/examples/generated/scene-01/original.png) | ![山湖加掩码](docs/examples/generated/scene-01/masked.png) | ![山湖修复结果](docs/examples/generated/scene-01/repaired.png) |
+| 石板街巷 · Places | ![石板街巷原图](docs/examples/generated/scene-02/original.png) | ![石板街巷加掩码](docs/examples/generated/scene-02/masked.png) | ![石板街巷修复结果](docs/examples/generated/scene-02/repaired.png) |
+
+### 项目原有示例
+
+| 模型 | 原图 | 加掩码的原图 | 修复结果 |
+| --- | --- | --- | --- |
+| FFHQ · 人脸 | ![FFHQ 人脸原图](docs/examples/ffhq/before.png) | ![FFHQ 人脸加掩码](docs/examples/ffhq/masked.png) | ![FFHQ 人脸修复结果](docs/examples/ffhq/after.png) |
+| CelebA-HQ · 人脸 | ![CelebA-HQ 人脸原图](docs/examples/celeba-hq/before.png) | ![CelebA-HQ 人脸加掩码](docs/examples/celeba-hq/masked.png) | ![CelebA-HQ 人脸修复结果](docs/examples/celeba-hq/after.png) |
+| Places · 场景 | ![Places 场景原图](docs/examples/places/before.png) | ![Places 场景加掩码](docs/examples/places/masked.png) | ![Places 场景修复结果](docs/examples/places/after.png) |
 
 ## 本地运行
 
