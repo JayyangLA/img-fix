@@ -4,8 +4,8 @@
 
 | 样例 | MAT 权重 | 原掩码文件名 | 遮挡面积 |
 | --- | --- | --- | --- |
-| 人像 1 | FFHQ | [000003.png](portrait-01/mask.png) | 52.3% |
-| 人像 2 | CelebA-HQ | [000014.png](portrait-02/mask.png) | 63.7% |
+| 人像 1 | FFHQ | [000006.png](portrait-01/mask.png) | 55.7% |
+| 人像 2 | CelebA-HQ | [000006.png](portrait-02/mask.png) | 55.7% |
 | 山湖 | Places | [000006.png](scene-01/mask.png) | 55.7% |
 | 石板街巷 | Places | [000008.png](scene-02/mask.png) | 70.4% |
 
